@@ -1,0 +1,5 @@
+{
+  "name": "Tarekul AI Studio",
+  "description": "An AI-powered tool for Bangladeshi e-commerce sellers to transform multiple product photos into high-quality, studio-style images using the Gemini 2.5 flash image model make a wordpress plugin",
+  "requestFramePermissions": []
+}
